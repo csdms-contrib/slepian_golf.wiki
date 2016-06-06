@@ -4,7 +4,7 @@ To get a full installation of the vector Slepian software including all prerequi
 
 http://alainplattner.net/downloads/setup.sh
  
-The setup script requires `wget` and `git` to be installed. Alternatively you can download and organize the files yourself following the description in the setup.sh file. 
+The setup script requires [wget](https://www.gnu.org/software/wget/) and [git](https://git-scm.com/) to be installed. Alternatively you can download and organize the files yourself following the description in the setup.sh file. 
 
 I also prepared a demo file for some of the vector Slepian functions and to give you an idea where to start:
 
