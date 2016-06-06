@@ -48,5 +48,7 @@ For Octave you may need to install some additional packages like the
 io package, the statistics package, the mapping package etc. Just run
 
 pkg install -forge io
+
 pkg install -forge statistics
+
 etc.
