@@ -27,28 +27,28 @@ Place setup.sh into a folder in which you want to install the software
 
 Run
 
-./setup.sh
+`./setup.sh`
 
 ###Initialization and demos
 
-After starting Octave or Matlab, run
+After starting Octave or Matlab, run in Matlab or Octave
 
-initialize
+`initialize`
 
 This will be necessary each time you start Matlab/Octave to set the paths.
 
 The m-file "vectordemos.m" contains a few demos. To run it, save it in the same folder 
 as the script "setup.sh" and within Matlab or Octave, run
 
-vectordemos(1)
+`vectordemos(1)`
 
 etc.  
 
 For Octave you may need to install some additional packages like the
-io package, the statistics package, the mapping package etc. Just run
+io package, the statistics package, the mapping package etc. Just run in Octave
 
-pkg install -forge io
+`pkg install -forge io`
 
-pkg install -forge statistics
+`pkg install -forge statistics`
 
 etc.
