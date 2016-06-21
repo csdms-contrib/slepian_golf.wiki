@@ -1,29 +1,28 @@
 ###Welcome to the slepian_golf wiki!
 
-To get a full installation of the vector Slepian software including all prerequisites from slepian_alpha, etc, I prepared a setup script that you can obtain from my website:
+To get a full installation of the vector Slepian software including all prerequisites from slepian_alpha, etc, I prepared a setup script that you can obtain from the VectorSlepian repository:
 
-http://alainplattner.net/downloads/setup.sh
+https://raw.githubusercontent.com/AlainPlattner/VectorSlepian/master/setup.sh
  
 The setup script requires [wget](https://www.gnu.org/software/wget/) and [git](https://git-scm.com/) to be installed. Alternatively you can download and organize the files yourself following the description in the setup.sh file. 
 
-I also prepared a demo file for some of the vector Slepian functions and to give you an idea where to start:
+The simplest way to install everything is to clone the [VectorSlepian repository](https://github.com/AlainPlattner/VectorSlepian) and then run the setup.sh script.
 
-http://alainplattner.net/downloads/vectordemos.m
+The [VectorSlepian repository](https://github.com/AlainPlattner/VectorSlepian) also contains a demo file for some of the vector Slepian functions and will give you an idea where to start:
 
-To set the paths etc within Matlab you can use the initialize m-file:
+To set the paths etc within Matlab you can use the initialize m-file also available from the [VectorSlepian repository](https://github.com/AlainPlattner/VectorSlepian)
 
-I also prepared a demo file for some of the vector Slepian functions and to give you an idea where to start:
-
-http://alainplattner.net/downloads/initialize.m
-
-Some of the data files can be found on the website
+The data files required by some of the functions can be found on the website
 
 http://geoweb.princeton.edu/people/simons/software.html
 
+The setup.sh script will automatically download these data files and store them in a suitable folder structure. 
 
 ###Installation using the setup.sh file
 
-Place setup.sh into a folder in which you want to install the software
+Clone the repository https://github.com/AlainPlattner/VectorSlepian.git
+
+`cd VectorSlepian`
 
 Run
 
