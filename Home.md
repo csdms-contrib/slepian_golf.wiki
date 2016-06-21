@@ -1,6 +1,6 @@
 ###Welcome to the slepian_golf wiki!
 
-To get a full installation of the vector Slepian software including all prerequisites from slepian_alpha, etc, I prepared a setup script that you can obtain from the VectorSlepian repository:
+To get a full installation of the vector Slepian software including all prerequisites from slepian_alpha, etc, I prepared a setup script that you can obtain from the [VectorSlepian repository](https://github.com/AlainPlattner/VectorSlepian):
 
 https://raw.githubusercontent.com/AlainPlattner/VectorSlepian/master/setup.sh
  
