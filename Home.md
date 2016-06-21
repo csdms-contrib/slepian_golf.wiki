@@ -20,7 +20,9 @@ The setup.sh script will automatically download these data files and store them 
 
 ###Installation using the setup.sh file
 
-Clone the repository https://github.com/AlainPlattner/VectorSlepian.git
+Clone the VectorSlepian repository:
+
+`git clone https://github.com/AlainPlattner/VectorSlepian.git`
 
 `cd VectorSlepian`
 
